@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 1st Anniversary, My Love 🌸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Petit+Formal+Script&family=Jost:wght@200;300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/dark-romantic.css" />
+  <link rel="stylesheet" href="css/performance.css" />
+  <link rel="stylesheet" href="css/gpu-optimization.css" />
+  <!-- Device tier detection: runs synchronously so later scripts can read window.DeviceTier -->
+  <script src="js/device-tier-system.js"></script>
+</head>
+<body>
+
+  <!-- ===== GLOBAL CINEMATIC BACKGROUND (fixed, z=-10, one unified layer) ===== -->
+  <div id="global-bg-layer" aria-hidden="true"></div>
+
+  <!-- ===== INTRO SCENE ===== -->
+  <div id="intro-scene">
+    <canvas id="particle-canvas-intro"></canvas>
+    <div id="gift-wrapper">
+      <div id="gift-container" onclick="openGift()">
+        <div id="gift-box">
+          <div class="gift-lid">
+            <div class="ribbon-h"></div>
+            <div class="ribbon-v"></div>
+            <div class="bow">
+              <div class="bow-left"></div>
+              <div class="bow-right"></div>
+              <div class="bow-center"></div>
+            </div>
+          </div>
+          <div class="gift-body">
+            <div class="ribbon-body-h"></div>
+            <div class="ribbon-body-v"></div>
+          </div>
+        </div>
+        <p class="gift-hint">✨ tap to open our year ✨</p>
+      </div>
+      <div id="bloom-container"></div>
+    </div>
+    <div id="petal-rain-intro"></div>
+    <div id="intro-overlay"></div>
+  </div>
+
+  <!-- Fixed ambient layers — live at body level so they cover ALL sections -->
+  <div class="cinematic-vignette"></div>
+  <canvas id="particle-canvas"></canvas>
+  <div id="falling-petals"></div>
+
+  <!-- ===== MAIN WEBSITE ===== -->
+  <div id="main-site" class="hidden">
+
+    <!-- ===== HERO ===== -->
+    <section id="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow">one year of us, still blooming</p>
+        <h1 class="hero-title">
+          <span class="line1">Happy 1st Anniversary,</span>
+          <span class="line2 italic">My Forever Person</span>
+        </h1>
+        <p class="hero-sub">365 days with you and somehow my heart still falls for you a little harder every single day.</p>
+        <div class="hero-flowers">
+          <svg class="hero-flower" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <g class="flower-group">
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,182,193,0.85)" class="petal p1"/>
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,182,193,0.85)" class="petal p2" transform="rotate(60,50,50)"/>
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,182,193,0.85)" class="petal p3" transform="rotate(120,50,50)"/>
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,192,203,0.85)" class="petal p4" transform="rotate(180,50,50)"/>
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,192,203,0.85)" class="petal p5" transform="rotate(240,50,50)"/>
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,192,203,0.85)" class="petal p6" transform="rotate(300,50,50)"/>
+              <circle cx="50" cy="50" r="10" fill="rgba(255,220,180,0.95)"/>
+            </g>
+          </svg>
+        </div>
+        <a href="#message" class="scroll-btn">
+          <span>Scroll, let's relive it</span>
+          <div class="scroll-arrow">↓</div>
+        </a>
+      </div>
+      
+        
+        
+        
+      </div>
+    </section>
+
+    <!-- ===== MESSAGE ===== -->
+    <section id="message">
+      <div class="section-inner">
+        <div class="message-card glass">
+          <div class="card-flowers-top">
+            <span class="inline-flower">🌸</span>
+            <span class="inline-flower delay1">🌺</span>
+            <span class="inline-flower delay2">🌸</span>
+          </div>
+          <p class="msg-label">to the one who stayed</p>
+          <h2 class="msg-title">One year in,<br/><em>and still my</em><br/>favorite chapter.</h2>
+          <p class="msg-body">GOOD MORNING CAYAANG...Hari ini aku sengaja pengen nulis panjang lebar kayak gini buat kamu. Ada banyak banget hal yang numpuk di kepala aku, yang mungkin selama ini jarang atau belum pernah aku sampein langsung ke kamu cayang.</p>
+          <p class="msg-body">​Hari ini, tepat di hari anniversary kita yang ke-1 tahun, aku mau bilang makasih karena kamu udah bertahan dan berjuang bareng aku selama 365 hari ini. Setahun ini bukan waktu yang singkat cayang, dan lewat semua tawa, air mata, serta obrolan kita, aku makin sadar betapa berartinya kamu di hidup aku. Happy 1st anniversary, cayaaang.</p>
+          <p class="msg-body">​Pertama-tama, aku mau bilang makasih yang sebesar-besarnya. timaaci ya, cayang, uda hadir dan memilih untuk tetap tinggal di hidup aku. Dan yang paling penting, maacih banyak karena kamu selalu jadi support system terbaik yang pernah aku punya. Di saat dunia aku lagi berisik, lagi capek, atau lagi nggak baik-baik aja, kehadiran kamu selalu jadi satu-satunya tempat aku bisa merasa tenang. makasih banyak uda selalu jadi penyemangat aku terus, selalu ngedengerin keluh kesah aku ,dan selalu ngeyakinin aku kalau aku bisa ngelewatin segalanya. Aku gatau gimana jadinya hari hari aku kalau gaada kamu yang selalu nguatin aku. Cara kamu ngedukung aku, cara kamu percaya ke aku bahkan di saat aku sendiri ragu sama diri aku sendiri, itu bener-bener berarti banget buat aku. Kamu itu lebih dari sekadar pacar, kamu itu sandaran ternyaman dan kekuatan buat aku ,walaupun kita virtual, tapi aku selalu ngerasa kalo kita itu deket</p>
+          <p class="msg-body">​Tapi di balik rasa terima kasihku yang besar, aku juga mau minta maaf yang setulus-tulusnya dari lubuk hati aku. Maaf ya, Sayang, kalau selama ini aku masih banyak banget kurangnya. Masih sering banget egois. Maaf kalau sikap aku, ketidaksabarannya aku, atau perkataan aku kadang malah bikin perasaan kamu nggak karuan terus malah bikin kamu kepikiran. Aku tau, kadang ucapan atau cara aku nyampein sesuatu malah jadi beban di pikiran kamu, padahal niat aku ga pernah mau bikin kamu cemas atau merasa bersalah. Maaf kalau ego aku masih sering muncul, dan maaf karena aku belum bisa jadi sosok yang sesempurna yang kamu harapkan. Aku bener-bener nyesal kalau ada hari-hari di mana aku bukannya bikin kamu bahagia, tapi malah bikin kamu sedih atau merasa sendirian.</p>
+          <p class="msg-body">​Aku sayang banget sama yuyuuu. Hubungan kita ini berharga banget buat aku, dan aku nggak mau kehilangan kamu. Tolong jangan pernah bosan untuk ngingetin aku ya kalau aku salah melangkah atau salah bicara. Aku pengen kita bisa terus saling memperbaiki diri, saling belajar, dan tumbuh bareng-bareng ngelewatin apa pun ke depannya.
+​timaacih yaaa uda jadi rumah terbaik tempat aku pulang, dan maaf buat segala luka yang pernah aku gores tanpa sengaja. I love you so much, more than you know, cayang yuyuuuu</p>
+          <p class="msg-body">HAPPY ANNIVERSARY YUYUUU NYA AKUUU. Aku sayang banget sama yuyuuu. Hubungan kita ini berharga banget buat aku, dan aku nggak mau kehilangan kamu. Tolong jangan pernah bosan untuk ngingetin aku ya kalau aku salah melangkah atau salah bicara. Aku pengen kita bisa terus saling memperbaiki diri, saling belajar, dan tumbuh bareng-bareng ngelewatin apa pun ke depannya.
+​timaacih yaaa uda jadi rumah terbaik tempat aku pulang, dan maaf buat segala luka yang pernah aku gores tanpa sengaja. I love you so much, more than you know, cayang yuyuuuu</p>
+          <div class="msg-signature">— happy anniversary, forever yours 🌹</div>
+        </div>
+      </div>
+      <div class="section-petals">
+        <div class="s-petal sp1">🌸</div>
+        <div class="s-petal sp2">🌺</div>
+        <div class="s-petal sp3">🌼</div>
+        <div class="s-petal sp4">🌸</div>
+        <div class="s-petal sp5">🌷</div>
+      </div>
+    </section>
+
+    <!-- ===== REASONS ===== -->
+    <section id="reasons">
+      <div class="section-inner">
+        <p class="section-eyebrow">a whole year of reasons</p>
+        <h2 class="section-title">Why I Still Fall For You</h2>
+        <div class="reasons-grid">
+          <div class="reason-card glass reveal-card"><div class="reason-icon">🌹</div><h3>Your Smile</h3><p>Still my favorite thing in the world, a year later and counting.</p></div>
+          <div class="reason-card glass reveal-card delay1"><div class="reason-icon">💫</div><h3>Your Soul</h3><p>One year with you and I'm still discovering new reasons to love it.</p></div>
+          <div class="reason-card glass reveal-card delay2"><div class="reason-icon">🌸</div><h3>Your Kindness</h3><p>You've made me softer, kinder, and so much more myself.</p></div>
+          <div class="reason-card glass reveal-card delay3"><div class="reason-icon">✨</div><h3>Your Laughter</h3><p>The soundtrack of our whole first year together.</p></div>
+          <div class="reason-card glass reveal-card delay4"><div class="reason-icon">🌺</div><h3>Your Strength</h3><p>I've watched you grow this year and it makes me love you even more.</p></div>
+          <div class="reason-card glass reveal-card delay5"><div class="reason-icon">💖</div><h3>Simply You</h3><p>Every season of you so far, and I'm staying for all the next ones too.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GARDEN ===== -->
+    <section id="garden">
+      <div class="garden-bg"></div>
+      <div class="section-inner">
+        <p class="section-eyebrow">our little world, year one</p>
+        <h2 class="section-title garden-title">A Year We Grew<br/><em>Together</em></h2>
+        <div class="flower-garden">
+          <div class="garden-flower gf1"><div class="gf-bloom">🌹</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong>Rose</strong><span>one year, endless love</span></div></div>
+          <div class="garden-flower gf2"><div class="gf-bloom">🌸</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong>Cherry Blossom</strong><span>still as sweet as day one</span></div></div>
+          <div class="garden-flower gf3"><div class="gf-bloom">🪷</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong>Lotus</strong><span>my whole heart, no doubts</span></div></div>
+          <div class="garden-flower gf4"><div class="gf-bloom">🌺</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong>Hibiscus</strong><span>a love that only got deeper</span></div></div>
+          <div class="garden-flower gf5"><div class="gf-bloom">🌼</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong>Daisy</strong><span>chose you then, choose you now</span></div></div>
+          <div class="garden-flower gf6"><div class="gf-bloom">🌷</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong>Tulip</strong><span>happiest year of my life</span></div></div>
+          <div class="garden-flower gf7"><div class="gf-bloom">🌻</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong>Sunflower</strong><span>my favorite kind of sunshine</span></div></div>
+        </div>
+        <p class="garden-note">✨ hover each flower, it remembers us too ✨</p>
+      </div>
+    </section>
+
+    <!-- ===== MEMORIES ===== -->
+    <section id="memories">
+      <div class="section-inner">
+        <p class="section-eyebrow">a year, frame by frame</p>
+        <h2 class="section-title">Our First Year<br/><em>In Pictures</em></h2>
+        <div class="gallery-grid">
+          <div class="gallery-card glass gc1"><img src="assets/images/img1.jpeg" class="gallery-img" alt="Photo 1"><div class="gallery-caption">one</div></div>
+          <div class="gallery-card glass gc2"><img src="assets/images/img2.jpeg" class="gallery-img" alt="Photo 2"><div class="gallery-caption">whole</div></div>
+          <div class="gallery-card glass gc3"><img src="assets/images/img3.jpeg" class="gallery-img" alt="Photo 3"><div class="gallery-caption">year</div></div>
+          <div class="gallery-card glass gc4"><img src="assets/images/img4.jpeg" class="gallery-img" alt="Photo 4"><div class="gallery-caption">with you</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINALE ===== -->
+    <section id="finale">
+      <canvas id="finale-canvas"></canvas>
+      <div class="finale-inner">
+        <div class="finale-flowers">
+          <span class="ff">🌸</span><span class="ff delay1">🌺</span><span class="ff delay2">🌹</span><span class="ff delay3">🌸</span><span class="ff delay4">🌷</span>
+        </div>
+        <p class="finale-eyebrow">here's to year two and beyond</p>
+        <h2 class="finale-title">Happy 1st Anniversary,<br/><em>I Choose You Again</em></h2>
+        <p class="finale-body">A year ago you became my favorite person, and somehow that feeling never got old, it only grew bigger. No matter what comes next, just know there's a whole heart out here that's been yours since day one and isn't planning on changing that anytime soon. Here's to many, many more years of us.</p>
+        <div class="finale-heart"><div class="heart-pulse">💗</div></div>
+        <p class="finale-sig">made with all my love, for you, on our anniversary 🌸</p>
+      </div>
+    </section>
+
+    <footer><p>🌸 happy 1st anniversary, made with love 🌸</p></footer>
+  </div>
+
+  <!-- Scripts — tier already set in <head>; engine files load in dependency order -->
+  <script src="js/render-loop.js"></script>
+  <script src="js/particle-pool.js"></script>
+  <script src="js/performance-manager.js"></script>
+  <script src="js/canvas-flower-engine.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/audio-system.js"></script>
+  <script src="js/intro.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
